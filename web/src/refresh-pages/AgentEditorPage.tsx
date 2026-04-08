@@ -92,6 +92,7 @@ import {
 import ConfirmationModalLayout from "@/refresh-components/layouts/ConfirmationModalLayout";
 import ShareAgentModal from "@/sections/modals/ShareAgentModal";
 import AgentKnowledgePane from "@/sections/knowledge/AgentKnowledgePane";
+import KhalsaSourceSection from "@/sections/agents/KhalsaSourceSection";
 import { ValidSources } from "@/lib/types";
 import { useVectorDbEnabled } from "@/providers/SettingsProvider";
 import { useUser } from "@/providers/UserProvider";
@@ -1588,6 +1589,12 @@ export default function AgentEditorPage({
                           </GeneralLayouts.Section>
                         </SimpleCollapsible.Content>
                       </SimpleCollapsible>
+
+                      <Separator noPadding />
+
+                      <KhalsaSourceSection
+                        existingPersonaId={existingAgent?.id}
+                      />
 
                       {existingAgent && (
                         <>
